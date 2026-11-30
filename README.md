@@ -1,0 +1,1 @@
+# Idlegame1.0

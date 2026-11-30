@@ -1,1 +1,2 @@
-# Idlegame1.0
+# Idle Empire V1.2
+Godot 4.4.1 source. Import project.godot and run. Upload all files at repository root, including .github/workflows/android.yml. In GitHub Actions choose Android APK and Run workflow. Download the artifact ZIP and extract the APK. Debug signing is generated on each clean runner, so subsequent APKs may require uninstalling the old app (losing local saves). Build and gameplay are untested. New save file; no V1.1 migration. Achievement presentation is a basic list, not a graphical collection grid. Economy values are provisional.
